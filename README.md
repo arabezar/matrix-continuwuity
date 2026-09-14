@@ -98,7 +98,7 @@ ash-4.4# curl -sLO https://raw.githubusercontent.com/arabezar/matrix-continuwuit
 ## Тестирование сервера
 Есть множество вариантов, например, [testmatrix](https://codeberg.org/spaetz/testmatrix), - после установки инструмента в консоли `VS Code` введите команду:
 ```bash
-testmatrix exemple.com
+testmatrix example.com
 ```
 <details>
 <summary>инструмент укажет на проблемы с сервером</summary>
@@ -125,12 +125,12 @@ Testing server example.com
 ✔ Room summaries (MSC3266) (unstable) support
 ✔ Direct registration and guest access forbidden per se 👍
 ```
-> Не обращайте внимания на крестик внизу: при включении MSC4140 в `Dendrite`, последний начинает безбожно глючить, - видео рвётся сразу после подключения.
+> Не обращайте внимания на крестик внизу: при включении MSC4140 в `continuwuity`, последний начинает безбожно глючить, - видео рвётся сразу после подключения.
 </details>
 Можно протестировать и авторизацию с указанием пользователя и токена (который можно найти в UI клиента после регистрации пользователя; например, в Element Web - клик на пользователе > Все настройки > Помощь и о программе > Токен доступа)
 
 ```bash
-testmatrix -u admin -t <token> exemple.com
+testmatrix -u admin -t <token> example.com
 ```
 
 ### Тестирование в браузере
